@@ -59,7 +59,7 @@ importers:
         version: 2.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
       '@release-it/conventional-changelog':
         specifier: 12.0.2
-        version: 12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.2.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0))
+        version: 12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.3.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0))
       '@types/jest':
         specifier: 30.0.0
         version: 30.0.0
@@ -97,8 +97,8 @@ importers:
         specifier: 5.0.0
         version: 5.0.0(prettier@3.10.3)
       release-it:
-        specifier: 21.2.0
-        version: 21.2.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0)
+        specifier: 21.3.0
+        version: 21.3.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -2632,8 +2632,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  release-it@21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  release-it@21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -3866,7 +3866,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.0
 
-  '@release-it/conventional-changelog@12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.2.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0))':
+  '@release-it/conventional-changelog@12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.3.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0))':
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       concat-stream: 2.0.0
@@ -3874,7 +3874,7 @@ snapshots:
       conventional-changelog-angular: 9.4.0
       conventional-changelog-conventionalcommits: 10.4.1
       conventional-recommended-bump: 12.1.1
-      release-it: 21.2.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0)
+      release-it: 21.3.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0)
       semver: 7.8.6
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -5622,7 +5622,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  release-it@21.2.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0):
+  release-it@21.3.0(@types/node@26.6.12)(magicast@0.5.5)(supports-color@7.2.0):
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@26.6.12)
       '@octokit/rest': 22.0.1
