@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@antfu/ni':
         specifier: ^30.0.0
-        version: 30.6.0
+        version: 30.7.0
       '@mrleebo/prisma-ast':
         specifier: ^0.16.0
         version: 0.16.0
@@ -108,8 +108,8 @@ importers:
 
 packages:
 
-  '@antfu/ni@30.6.0':
-    resolution: {integrity: sha512-vRZX+aPd9UzUMjsCeH0CR4ldbCwwGaKjbotF7PBRyZdbZRZJz3Em+HXUNaxGWcdajRpTBL1HQ0KECudftPs7CQ==}
+  '@antfu/ni@30.7.0':
+    resolution: {integrity: sha512-Wi0+mq2YZLg5tPgrjrW/rVywggZ3aL0vMxy2NLUcpfg8rTgfGNFpdefN/pZAabWCn67ppLvZ/0FsDXFnvHPrhA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -3077,7 +3077,7 @@ packages:
 
 snapshots:
 
-  '@antfu/ni@30.6.0':
+  '@antfu/ni@30.7.0':
     dependencies:
       fzf: 0.5.2
       package-manager-detector: 1.10.0
