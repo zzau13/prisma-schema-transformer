@@ -57,7 +57,7 @@
     "fp-ts": "2.16.11",
     "immer": "^11.0.0",
     "pluralize": "^8.0.0",
-    "prisma": "^7.0.0",
+    "prisma": "^8.0.0",
     "ts-toolbelt": "^9.6.0"
   },
   "devDependencies": {
